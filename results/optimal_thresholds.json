@@ -1,0 +1,7 @@
+{
+  "best_f1_threshold": 0.17229247093200684,
+  "best_f1_score": 0.9975951903802615,
+  "balanced_threshold": 0.033394865691661835,
+  "balanced_precision": 0.9956,
+  "balanced_recall": 0.9956
+}

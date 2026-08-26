@@ -1,0 +1,19 @@
+# OPTIONAL: only needed for `evaluate.py --shap`. Install separately,
+# AFTER requirements.txt succeeds, and AFTER the core pipeline is
+# confirmed working -- shap pulls in numba, which pulls in llvmlite,
+# which needs to build against a matching LLVM toolchain and commonly
+# fails to build from source (missing LLVMConfig.cmake) on machines
+# without a pre-built wheel available for their exact Python version/OS/
+# architecture combination.
+#
+#   pip install -r requirements-optional.txt
+#
+# If llvmlite fails to build:
+#   macOS:  brew install llvm@14 && \
+#           LLVM_CONFIG=$(brew --prefix llvm@14)/bin/llvm-config \
+#           pip install llvmlite --no-binary llvmlite
+#   OR simply skip SHAP entirely -- evaluate.py's gain-based feature
+#   importance (no --shap flag) covers the explainability objective
+#   without this dependency at all. SHAP is a nice-to-have addition,
+#   not required by the proposal's Methodology.
+shap==0.44.1

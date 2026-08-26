@@ -1,0 +1,172 @@
+[
+  {
+    "sample_index": 12751,
+    "top_features": [
+      [
+        "col_transitions_total",
+        1487.7717
+      ],
+      [
+        "lexical_dim_3952",
+        73.8759
+      ],
+      [
+        "lexical_dim_3642",
+        31.3317
+      ]
+    ]
+  },
+  {
+    "sample_index": 12199,
+    "top_features": [
+      [
+        "col_transitions_total",
+        2500.8267
+      ],
+      [
+        "lexical_dim_0002",
+        26.685
+      ],
+      [
+        "visual_dim_1103",
+        15.5338
+      ]
+    ]
+  },
+  {
+    "sample_index": 9549,
+    "top_features": [
+      [
+        "col_transitions_total",
+        1908.6544
+      ],
+      [
+        "lexical_dim_3952",
+        135.1896
+      ],
+      [
+        "lexical_dim_3642",
+        57.3356
+      ]
+    ]
+  },
+  {
+    "sample_index": 7663,
+    "top_features": [
+      [
+        "col_transitions_total",
+        2823.8298
+      ],
+      [
+        "lexical_dim_0002",
+        60.6644
+      ],
+      [
+        "lexical_dim_3642",
+        19.7885
+      ]
+    ]
+  },
+  {
+    "sample_index": 4045,
+    "top_features": [
+      [
+        "col_transitions_total",
+        1898.8665
+      ],
+      [
+        "lexical_dim_3952",
+        82.3705
+      ],
+      [
+        "lexical_dim_3642",
+        34.9343
+      ]
+    ]
+  },
+  {
+    "sample_index": 614,
+    "top_features": [
+      [
+        "col_transitions_total",
+        1512.2416
+      ],
+      [
+        "lexical_dim_0002",
+        26.685
+      ],
+      [
+        "visual_dim_1103",
+        16.5763
+      ]
+    ]
+  },
+  {
+    "sample_index": 247,
+    "top_features": [
+      [
+        "col_transitions_total",
+        2070.156
+      ],
+      [
+        "lexical_dim_0002",
+        26.685
+      ],
+      [
+        "visual_dim_0342",
+        17.6398
+      ]
+    ]
+  },
+  {
+    "sample_index": 4615,
+    "top_features": [
+      [
+        "col_transitions_total",
+        2584.0245
+      ],
+      [
+        "lexical_dim_3952",
+        88.4806
+      ],
+      [
+        "lexical_dim_3642",
+        37.5257
+      ]
+    ]
+  },
+  {
+    "sample_index": 2628,
+    "top_features": [
+      [
+        "col_transitions_total",
+        1996.7462
+      ],
+      [
+        "lexical_dim_3276",
+        35.8157
+      ],
+      [
+        "lexical_dim_3642",
+        32.6725
+      ]
+    ]
+  },
+  {
+    "sample_index": 1128,
+    "top_features": [
+      [
+        "col_transitions_total",
+        2584.0245
+      ],
+      [
+        "lexical_dim_3952",
+        95.2326
+      ],
+      [
+        "lexical_dim_3642",
+        40.3893
+      ]
+    ]
+  }
+]

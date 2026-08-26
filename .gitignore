@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.venv/
+
+# Large data files
+data/
+*.npy
+*.png
+*.jpg
+*.jpeg
+
+# Large models (if >100MB)
+# Use Git LFS instead
+models/*.pkl
+
+# Logs
+*.log
+nohup.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
