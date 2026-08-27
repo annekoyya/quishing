@@ -270,3 +270,4 @@ python3 scripts/robustness_tests.py \
 2. Run section 5.1–5.2 to get from raw datasets to a trained core model.
 3. Confirm the MobileNetV2 dimension check before trusting anything downstream.
 4. Run whichever section 5.3 scripts your current writing/deadline needs — they're independent of each other except for shared inputs (trained model, saved TF-IDF/scaler, feature splits).
+# quishing
