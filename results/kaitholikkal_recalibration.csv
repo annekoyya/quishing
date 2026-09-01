@@ -1,0 +1,4 @@
+stage,threshold,auc,accuracy,precision,recall,f1
+raw (original threshold),0.65,0.4600072098765432,0.5,0.5,1.0,0.6666666666666666
+raw (threshold=0.5),0.5,0.4600072098765432,0.5,0.5,1.0,0.6666666666666666
+"recalibrated (Platt, threshold=0.5)",0.5,0.5399927901234568,0.5,0.0,0.0,0.0
